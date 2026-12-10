@@ -1,0 +1,81 @@
+
+[v9 Enc] 100.0% (911213660 / 911213660 B) | Elapsed: 37816.7s | ETA:    0.0s |  23.53 KB/s   
+[v9 Dec] 100.0% (911213660 / 911213660 B) | Elapsed: 36553.4s | ETA:    0.0s |  24.34 KB/s   
+[WikiPreTransform] 1000000000 B -> 911213660 B (8.87863% fold)
+[v9] Running benchmark on C:\Users\Hp\Documents\00-33\enwik9_1000mb.txt (1000000000 bytes)...
+
+================================================================================
+  v9 RE-WEIGHTED CHAMPIONSHIP SQUAD BENCHMARK REPORT (33 Specialists / 7 Regimes)
+================================================================================
+  Raw Size        : 1000000000 bytes (953.67 MB)
+  Compressed Size : 161715391 bytes
+  Compression     : 1.2937 bpb  (6.18x ratio)
+  Throughput      : Encode 25.82 KB/s (37827.34s) | Decode 26.71 KB/s (36556.33s)
+  Online Lexicon  : 4500000 trie nodes | 127855161 words tracked
+  Verification    : PASS (100% Bit-Exact Lossless)
+
+--------------------------------------------------------------------------------
+  5-REGIME BUCKET BREAKDOWN
+--------------------------------------------------------------------------------
+  ID  Bucket        Share (%)     Bytes        Avg BPB     Total Bits Cost
+  ------------------------------------------------------------------------------
+  B0  B0_SENTENCE_GRAM    16.25%   148090401      2.9817      441560977.9
+  B1  B1_NOUN_ENTITY    42.76%   389655642      1.1353      442390244.0
+  B2  B2_VERB_MORPH    15.89%   144765876      0.8163      118173977.7
+  B3  B3_PARTICLE_GLUE     6.99%    63655668      1.0082       64179186.3
+  B4  B4_NUM_STRUCT_UTF8    18.11%   165046073      1.3779      227418678.1
+  ------------------------------------------------------------------------------
+  TOTAL             100.00%   911213660      1.4198     1293723064.1
+
+--------------------------------------------------------------------------------
+  5-TEAM FUNCTIONAL SQUAD CONTRIBUTION
+--------------------------------------------------------------------------------
+  Functional Team                 Fire Rate (%)   Avg Net Logit/Bit
+  ------------------------------------------------------------------------------
+  TeamA_NGram (E00..E12)                99.99%         +5.87076
+  TeamB_DeepMatch (E13..14,24)          99.13%         +5.09879
+  TeamC_Syntax (E15..19,32)             96.04%         +4.67406
+  TeamD_LexMorph (E20..23,29..31)       93.78%         +5.32296
+  TeamE_StructFeed (E25..E28)           80.05%         +2.59721
+
+--------------------------------------------------------------------------------
+  33-SPECIALIST NET LOGIT/BIT LEADERBOARD (Ranked Highest -> Lowest)
+--------------------------------------------------------------------------------
+  Rank  Expert               Team              Active (%)  Fire (%)   Net Logit/Bit
+  ------------------------------------------------------------------------------
+  #1    E07_Order7           TeamA_NGram         100.00%   100.00%        +7.12847
+  #2    E08_Order8           TeamA_NGram          93.01%   100.00%        +6.93296
+  #3    E06_Order6           TeamA_NGram         100.00%    99.99%        +6.88363
+  #4    E05_Order5           TeamA_NGram         100.00%    99.99%        +6.85600
+  #5    E04_Order4           TeamA_NGram         100.00%    99.99%        +6.67633
+  #6    E12_Gap25            TeamA_NGram         100.00%    99.99%        +6.66911
+  #7    E09_Order9           TeamA_NGram          93.01%   100.00%        +6.51544
+  #8    E16_Word2_Bigram     TeamC_Syntax         81.89%    99.99%        +6.49193
+  #9    E30_Utf8Codepoint    TeamD_LexMorph      100.00%    95.29%        +6.46053
+  #10   E15_Word1_Prefix     TeamC_Syntax        100.00%    99.99%        +6.31488
+  #11   E20_BuckwStem1       TeamD_LexMorph       74.90%    99.99%        +6.31377
+  #12   E21_BuckwStem2       TeamD_LexMorph       74.90%    99.99%        +6.09276
+  #13   E03_Order3           TeamA_NGram         100.00%    99.99%        +5.84718
+  #14   E23_Phonotactic      TeamD_LexMorph       74.90%    99.99%        +5.58633
+  #15   E10_Gap13            TeamA_NGram         100.00%    99.99%        +5.34668
+  #16   E13_Indir1           TeamB_DeepMatch     100.00%    99.99%        +5.31669
+  #17   E02_Order2           TeamA_NGram         100.00%    99.99%        +5.15022
+  #18   E11_Gap14            TeamA_NGram         100.00%    99.99%        +5.12736
+  #19   E14_Indir2           TeamB_DeepMatch     100.00%    99.99%        +5.05447
+  #20   E18_WordShape        TeamC_Syntax         81.89%    99.99%        +4.95876
+  #21   E24_MultiMatch       TeamB_DeepMatch     100.00%    97.40%        +4.92521
+  #22   E29_OnlineLexicon    TeamD_LexMorph      100.00%    90.31%        +4.82821
+  #23   E26_NumChrono        TeamE_StructFeed     25.10%    71.01%        +4.53612
+  #24   E17_POS_Tag          TeamC_Syntax         81.89%    99.98%        +4.38848
+  #25   E31_WpmeMorph        TeamD_LexMorph       74.90%    71.59%        +4.38748
+  #26   E01_Order1           TeamA_NGram         100.00%    99.98%        +4.17846
+  #27   E19_SyntaxFSM        TeamC_Syntax        100.00%    99.98%        +3.71851
+  #28   E22_MorphAffixRole   TeamD_LexMorph       74.90%    99.98%        +3.37622
+  #29   E00_Order0           TeamA_NGram         100.00%    99.97%        +3.12726
+  #30   E28_PPMD             TeamE_StructFeed    100.00%    99.99%        +2.75633
+  #31   E27_LocalBurst       TeamE_StructFeed    100.00%    98.79%        +2.70814
+  #32   E32_WordBigramCache  TeamC_Syntax        100.00%    78.46%        +2.50092
+  #33   E25_ColStruct        TeamE_StructFeed    100.00%    43.65%        +1.84051
+================================================================================
+
+
