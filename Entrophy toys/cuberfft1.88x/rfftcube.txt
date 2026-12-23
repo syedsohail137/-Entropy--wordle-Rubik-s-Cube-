@@ -1,0 +1,21 @@
+======================================================================
+  PURE 48-BIT KOCIEMBA CUBE IMAGE BENCHMARK (ZERO LZ77)
+======================================================================
+  Input File         : your_test_file.bmp
+  Raw Size           : 3182646 bytes
+  Compressed Size    : 1688816 bytes
+  Compression        : 4.2451 bpb (1.88x ratio)
+  Total 48-Bit Cubes : 397927 (BitPlane-8B: 397542 | Direct-6B: 385)
+  Kociemba HTM Moves : 0-move: 327144 | 1-move: 47339 | 2-move: 23444
+  Zero-Faces / Cube  : 3.571 before -> 3.674 after Kociemba HTM
+  --------------------------------------------------------------------
+  BIT BUDGET BREAKDOWN:
+    HTM Move Stream  :     86858 bytes (0.2183 bpb)
+    6-Bit Face Masks :    137889 bytes (0.3466 bpb)
+    Active Face Data :   1464048 bytes (3.6801 bpb)
+  --------------------------------------------------------------------
+  Throughput         : Encode 315.32 KB/s | Decode 7221.23 KB/s
+  Lossless Check     : PASS (100% Bit-Exact)
+======================================================================
+
+haar and active face data wire///
